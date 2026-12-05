@@ -12,8 +12,8 @@ android {
         applicationId = "com.expressive.gram"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0-Expressive"
+        versionCode = 2
+        versionName = "2.0-TDLib"
     }
 
     buildTypes {
@@ -46,4 +46,5 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
+    implementation("com.github.tdlibx:td:1.8.56")
 }

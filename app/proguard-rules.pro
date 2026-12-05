@@ -1,1 +1,1 @@
-# Keep standard rules
+-keep class org.drinkless.tdlib.** { *; }
